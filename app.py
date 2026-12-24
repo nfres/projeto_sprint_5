@@ -7,7 +7,7 @@ import plotly_express as px
 
 # lendo o arquivo com os dados
 car_data = pd.read_csv(
-    "C:/Users/nafds/Projetos/projeto_sprint_5/vehicles_us.csv")
+    "vehicles_us.csv")
 
 
 # iniciando a programação do app
